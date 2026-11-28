@@ -1,9 +1,21 @@
 Finished
-13:05:57 Collection: 643 items
-13:05:57 Records: 643
-13:05:58 Fallback checks this run: 0
-13:05:58 Deezer checks this run: 0, found: 0
-13:05:58 Popularity checks this run: 0, found: 0
-13:05:58 Last.fm checks this run: 0, found: 0
-13:05:58 ReccoBeats checks this run: 0, found: 0
-13:05:58 Lookups this run: 0. Tracks still to look up: 0 (popularity: 0).
+20:58:18 Collection: 645 items
+20:58:23 Records: 645
+21:05:31 Fallback checks this run: 19
+21:05:32 Deezer check 'Shigeo Sekito - カーリーとキャロル = Carly & Carole': {'data': [], 'total': 0}
+21:05:33 Deezer check 'Shigeo Sekito - カーリーとキャロル': {'data': [{'id': 2476917711, 'readable': True, 'title': 'Carly & Carole', 'title_short': 'Carly & Carole', 'title_version': '', 'isrc': 'JPCO07405230', 'link': 'https://www.deezer.com/track/2476917711', 'duration': 216, 'rank': 110073, 'explicit_lyrics': False, 'explicit_content_lyrics': 0, 'explici
+21:05:33 Deezer track 2476917711 bpm=0 error=None
+21:05:34 Deezer check 'Shigeo Sekito - Carly & Carole': {'data': [{'id': 2539822001, 'readable': True, 'title': 'Carly & Carole', 'title_short': 'Carly & Carole', 'title_version': '', 'isrc': 'JPCO07405230', 'link': 'https://www.deezer.com/track/2539822001', 'duration': 213, 'rank': 213211, 'explicit_lyrics': False, 'explicit_content_lyrics': 0, 'explici
+21:05:35 Deezer track 2539822001 bpm=0 error=None
+21:05:36 Deezer track 2539822011 bpm=0 error=None
+21:05:37 Deezer track 2539822011 bpm=0 error=None
+21:05:38 Deezer track 2539822011 bpm=0 error=None
+21:06:22 Deezer checks this run: 19, found: 0
+21:06:58 Popularity checks this run: 19, found: 16
+21:06:59 Last.fm 'Shigeo Sekito - カーリーとキャロル = Carly & Carole': (37794, 87241)
+21:07:01 Last.fm 'Shigeo Sekito - ハピネス = Happiness Is Me And You': (22496, 52617)
+21:07:02 Last.fm 'Shigeo Sekito - マスカレード = This Masquerade': (21534, 47453)
+21:07:18 Last.fm checks this run: 19, found: 19
+21:07:51 ReccoBeats 200: {'content': [{'id': '7615cd1f-136e-49e9-9ffc-4cbc97559569', 'href': 'https://open.spotify.com/track/1DYTAJrspHHko3qfRC74NX', 'isrc': 'JPCO07405230', 'acousticness': 0.714, 'danceability': 0.728, 'energy': 0.455, 'instrumentalness': 0.0179, 'key': 9, 'liveness': 0.0696, 'loudness': -11.613, 'mode': 0
+21:07:51 ReccoBeats checks this run: 19, found: 11
+21:07:51 Lookups this run: 121. Tracks still to look up: 0 (popularity: 0).

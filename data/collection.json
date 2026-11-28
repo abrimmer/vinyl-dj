@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-19T03:34+00:00",
+ "updated": "2026-11-28T21:07+00:00",
  "spotify_resume_at": 1793111104.9769309,
  "source": "Discogs + GetSongBPM.com",
  "releases": [
@@ -71786,6 +71786,299 @@
    ]
   },
   {
+   "id": 38928184,
+   "title": "High-Flying",
+   "artist": "Hiromasa Suzuki",
+   "year": 2026,
+   "genres": [
+    "Jazz",
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Fusion",
+    "Jazz-Funk"
+   ],
+   "label": "Nipponophone",
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/t98fPyXJLm-7yHImX_SyBsV_ywbv1zZIpVmSJ4KWxLs/rs:fit/g:sm/q:90/h:565/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTI4/MTg0LTE3OTM4Njk2/MDAtNTU3My5qcGVn.jpeg",
+   "thumb": "https://i.discogs.com/kV79FNyQHWFSnKXfqRhz-sqyVWnrbGCDZ4VFsG2XXEI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTI4/MTg0LTE3OTM4Njk2/MDAtNTU3My5qcGVn.jpeg",
+   "folder": "Uncategorized",
+   "added": "2026-11-28T08:33:14-08:00",
+   "url": "https://www.discogs.com/release/38928184",
+   "master_id": 1016720,
+   "orig_year": 1976,
+   "tracks": [
+    {
+     "pos": "A1",
+     "title": "High-Flying",
+     "artist": "Hiromasa Suzuki",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:High-Flying artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "song:High-Flying artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "High-Flying",
+       "found": [
+        "High-Flying Future!! - 佐咲紗花",
+        "High-Flying Scotsman - The Spotnicks",
+        "High-Flying Scotsman - The Spotnicks"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 212635,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 1003,
+     "lfm_plays": 2689,
+     "lfm_v": 2,
+     "rb_v": 1
+    },
+    {
+     "pos": "A2",
+     "title": "Screwdriver",
+     "artist": "Hiromasa Suzuki",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Screwdriver artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "song:Screwdriver artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "Screwdriver",
+       "found": [
+        "Screwdriver - Korsakoff",
+        "Screwdriver - Jackyl",
+        "Screwdriver - The BellRays"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 122288,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 808,
+     "lfm_plays": 2326,
+     "lfm_v": 2,
+     "rb_v": 1
+    },
+    {
+     "pos": "A3",
+     "title": "Scramble",
+     "artist": "Hiromasa Suzuki",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Scramble artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "song:Scramble artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "Scramble",
+       "found": [
+        "Scramble - Sofa Surfers",
+        "Scramble - California Guitar Trio",
+        "Scramble - The Product G&B"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 130748,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 770,
+     "lfm_plays": 2096,
+     "lfm_v": 2,
+     "rb_v": 1
+    },
+    {
+     "pos": "B1",
+     "title": "Between O&M",
+     "artist": "Hiromasa Suzuki",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Between O&M artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "song:Between O&M artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "Between O&M",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 143409,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 285,
+     "lfm_plays": 800,
+     "lfm_v": 2,
+     "rb_v": 1
+    },
+    {
+     "pos": "B2",
+     "title": "Smash",
+     "artist": "Hiromasa Suzuki",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Smash artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "song:Smash artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "Smash",
+       "found": [
+        "Smash - The Rasmus",
+        "Smash - Chuck Loeb",
+        "Smash - Vivid"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 117866,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 606,
+     "lfm_plays": 1674,
+     "lfm_v": 2,
+     "rb_v": 1
+    },
+    {
+     "pos": "B3",
+     "title": "Straight Flash",
+     "artist": "Hiromasa Suzuki",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Straight Flash artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "song:Straight Flash artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "Straight Flash",
+       "found": [
+        "Straight Flash - コナミ矩形波倶楽部",
+        "Straight Flash - Naoko Terai"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 138223,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 539,
+     "lfm_plays": 1416,
+     "lfm_v": 2,
+     "rb_v": 1
+    },
+    {
+     "pos": "B4",
+     "title": "Out Of Focus",
+     "artist": "Hiromasa Suzuki",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Out Of Focus artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "song:Out Of Focus artist:Hiromasa Suzuki",
+       "found": []
+      },
+      {
+       "search": "Out Of Focus",
+       "found": [
+        "Out Of Focus - Mick Jagger",
+        "Out Of Focus - Love Battery",
+        "Out Of Focus - Blue Cheer"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 124580,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 818,
+     "lfm_plays": 2381,
+     "lfm_v": 2,
+     "rb_v": 1
+    }
+   ]
+  },
+  {
    "id": 6866179,
    "title": "比呂魅卿の犯罪",
    "artist": "Hiromi Go",
@@ -131835,6 +132128,731 @@
      "lfm_plays": 11973,
      "lfm_v": 2,
      "lfm_q": 1
+    }
+   ]
+  },
+  {
+   "id": 38949369,
+   "title": "セキトオ・シゲオ* – 華麗なるエレクトーン （ザ・ワードセキトオ・シゲオ* – 華麗なるエレクトーン （ザ・ワード）Special Sound Series Volume 2 The Word",
+   "artist": "Shigeo Sekito",
+   "year": 2026,
+   "genres": [
+    "Jazz",
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Easy Listening",
+    "Latin Jazz",
+    "Jazz-Funk"
+   ],
+   "label": "Nipponophone",
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/hsKKGbEQB2a6VN1aRXttebMlG4eshmMJJ75ij802QKU/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTQ5/MzY5LTE3OTM5NjU2/MTktMTI3MS5qcGVn.jpeg",
+   "thumb": "https://i.discogs.com/7vpn3GHjIUtqL-hOr1czcTSaWSPsx7Kw2VTpDInFEs0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTQ5/MzY5LTE3OTM5NjU2/MTktMTI3MS5qcGVn.jpeg",
+   "folder": "Uncategorized",
+   "added": "2026-11-28T08:34:02-08:00",
+   "url": "https://www.discogs.com/release/38949369",
+   "master_id": 2783930,
+   "orig_year": 1975,
+   "tracks": [
+    {
+     "pos": "A1",
+     "title": "カーリーとキャロル = Carly & Carole",
+     "artist": "Shigeo Sekito",
+     "duration": "3:33",
+     "cue_in": "0:00*",
+     "cue_out": "3:13*",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "130*",
+     "camelot": "8A*",
+     "tried": [
+      {
+       "search": "song:カーリーとキャロル = Carly & Carole artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:カーリーとキャロル = Carly & Carole artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:カーリーとキャロル artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Carly & Carole artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "カーリーとキャロル = Carly & Carole",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 213211,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 37794,
+     "lfm_plays": 87241,
+     "lfm_v": 2,
+     "spotify_id": "1DYTAJrspHHko3qfRC74NX",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "A2",
+     "title": "ハピネス = Happiness Is Me And You",
+     "artist": "Shigeo Sekito",
+     "duration": "4:10",
+     "cue_in": "0:00*",
+     "cue_out": "3:50*",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "142*",
+     "camelot": "3B*",
+     "tried": [
+      {
+       "search": "song:ハピネス = Happiness Is Me And You artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:ハヒネス = Happiness Is Me And You artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:ハヒネス artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Happiness Is Me And You artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "ハヒネス = Happiness Is Me And You",
+       "found": []
+      },
+      {
+       "search": "song:ハヒネス = Happiness Is Me And You artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:ハヒネス = Happiness Is Me And You artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:ハヒネス artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Happiness Is Me And You artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "ハヒネス = Happiness Is Me And You",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 242777,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 22496,
+     "lfm_plays": 52617,
+     "lfm_v": 2,
+     "spotify_id": "6p79cpat3npGo50ezqMXkb",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "A3",
+     "title": "マスカレード = This Masquerade",
+     "artist": "Shigeo Sekito",
+     "duration": "4:02",
+     "cue_in": "0:00*",
+     "cue_out": "3:42*",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "110*",
+     "camelot": "2B*",
+     "tried": [
+      {
+       "search": "song:マスカレード = This Masquerade artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:マスカレート = This Masquerade artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:マスカレート artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:This Masquerade artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "マスカレート = This Masquerade",
+       "found": []
+      },
+      {
+       "search": "song:マスカレート = This Masquerade artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:マスカレート = This Masquerade artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:マスカレート artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:This Masquerade artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "マスカレート = This Masquerade",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 236755,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 21534,
+     "lfm_plays": 47453,
+     "lfm_v": 2,
+     "spotify_id": "0kZqzfZ3GBgJmRkTWjAFGy",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "A4",
+     "title": "あまい囁き = Paroles Paroles",
+     "artist": "Shigeo Sekito",
+     "duration": "3:22",
+     "cue_in": "0:00*",
+     "cue_out": "3:02*",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "157*",
+     "camelot": "4A*",
+     "tried": [
+      {
+       "search": "song:あまい囁き = Paroles Paroles artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:あまい囁き = Paroles Paroles artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:あまい囁き artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Paroles Paroles artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "あまい囁き = Paroles Paroles",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 300785,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 9062,
+     "lfm_plays": 20859,
+     "lfm_v": 2,
+     "spotify_id": "0Jici1y3cUVbf1Bfp2IyJ8",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "A5",
+     "title": "青い影 = A Whiter Shade Of Pale",
+     "artist": "Shigeo Sekito",
+     "duration": "3:19",
+     "cue_in": "0:00*",
+     "cue_out": "2:59*",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "94*",
+     "camelot": "8B*",
+     "tried": [
+      {
+       "search": "song:青い影 = A Whiter Shade Of Pale artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:青い影 = A Whiter Shade Of Pale artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:青い影 artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:A Whiter Shade Of Pale artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "青い影 = A Whiter Shade Of Pale",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 238904,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 7133,
+     "lfm_plays": 16207,
+     "lfm_v": 2,
+     "spotify_id": "0CiANF8p7O8rClD7AeL6Ez",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "A6",
+     "title": "イエスタディ = Yesterday",
+     "artist": "Shigeo Sekito",
+     "duration": "4:07",
+     "cue_in": "0:00*",
+     "cue_out": "3:47*",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "110*",
+     "camelot": "7B*",
+     "tried": [
+      {
+       "search": "song:イエスタディ = Yesterday artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:イエスタティ = Yesterday artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:イエスタティ artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Yesterday artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "イエスタティ = Yesterday",
+       "found": []
+      },
+      {
+       "search": "song:イエスタティ = Yesterday artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:イエスタティ = Yesterday artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:イエスタティ artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Yesterday artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "イエスタティ = Yesterday",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 216583,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 9813,
+     "lfm_plays": 20847,
+     "lfm_v": 2,
+     "spotify_id": "149ZbUxhQ6w1hK57pHDhin",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "B1",
+     "title": "ザ・ワード I = The Word I",
+     "artist": "Shigeo Sekito",
+     "duration": "5:35",
+     "cue_in": "0:00*",
+     "cue_out": "5:15*",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:ザ・ワード I = The Word I artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:サ・ワート I = The Word I artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:サ・ワート I artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:The Word I artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "サ・ワート I = The Word I",
+       "found": []
+      },
+      {
+       "search": "song:サ・ワート I = The Word I artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:サ・ワート I = The Word I artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:サ・ワート I artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:The Word I artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "サ・ワート I = The Word I",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": null,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 4803,
+     "lfm_plays": 9748,
+     "lfm_v": 2,
+     "spotify_id": "0S8CZFFGlFqKgwXAnfaG08",
+     "rb_v": 1
+    },
+    {
+     "pos": "B2",
+     "title": "ザ・ワード II = The Word II",
+     "artist": "Shigeo Sekito",
+     "duration": "3:00",
+     "cue_in": "0:00*",
+     "cue_out": "2:40*",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "119*",
+     "camelot": "7A*",
+     "tried": [
+      {
+       "search": "song:ザ・ワード II = The Word II artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:サ・ワート II = The Word II artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:サ・ワート II artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:The Word II artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "サ・ワート II = The Word II",
+       "found": []
+      },
+      {
+       "search": "song:サ・ワート II = The Word II artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:サ・ワート II = The Word II artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:サ・ワート II artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:The Word II artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "サ・ワート II = The Word II",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": null,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 130153,
+     "lfm_plays": 433612,
+     "lfm_v": 2,
+     "spotify_id": "0S8CZFFGlFqKgwXAnfaG08",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "B3",
+     "title": "ブルー・レディーに赤いバラ = Red Roses For A Blue Lady",
+     "artist": "Shigeo Sekito",
+     "duration": "2:50",
+     "cue_in": "0:00*",
+     "cue_out": "2:30*",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "148*",
+     "camelot": "8B*",
+     "tried": [
+      {
+       "search": "song:ブルー・レディーに赤いバラ = Red Roses For A Blue Lady artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:フルー・レティーに赤いハラ = Red Roses For A Blue Lady artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:フルー・レティーに赤いハラ artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Red Roses For A Blue Lady artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "フルー・レティーに赤いハラ = Red Roses For A Blue Lady",
+       "found": []
+      },
+      {
+       "search": "song:フルー・レティーに赤いハラ = Red Roses For A Blue Lady artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:フルー・レティーに赤いハラ = Red Roses For A Blue Lady artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:フルー・レティーに赤いハラ artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Red Roses For A Blue Lady artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "フルー・レティーに赤いハラ = Red Roses For A Blue Lady",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 224519,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 6448,
+     "lfm_plays": 12701,
+     "lfm_v": 2,
+     "spotify_id": "2VVIXeNLAYJeZdK4quGZk3",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "B4",
+     "title": "ファニー = Funny You Should Say That",
+     "artist": "Shigeo Sekito",
+     "duration": "2:57",
+     "cue_in": "0:00*",
+     "cue_out": "2:37*",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "129*",
+     "camelot": "8A*",
+     "tried": [
+      {
+       "search": "song:ファニー = Funny You Should Say That artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:ファニー = Funny You Should Say That artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:ファニー artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Funny You Should Say That artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "ファニー = Funny You Should Say That",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 196606,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 5261,
+     "lfm_plays": 10778,
+     "lfm_v": 2,
+     "spotify_id": "6SuQQNeCqXSLrgToWDhDbA",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "B5",
+     "title": "ブルー・スター = Blue Star",
+     "artist": "Shigeo Sekito",
+     "duration": "3:25",
+     "cue_in": "0:00*",
+     "cue_out": "3:05*",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "102*",
+     "camelot": "4B*",
+     "tried": [
+      {
+       "search": "song:ブルー・スター = Blue Star artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:フルー・スター = Blue Star artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:フルー・スター artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Blue Star artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "フルー・スター = Blue Star",
+       "found": []
+      },
+      {
+       "search": "song:フルー・スター = Blue Star artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:フルー・スター = Blue Star artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:フルー・スター artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Blue Star artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "フルー・スター = Blue Star",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 146082,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 5522,
+     "lfm_plays": 11451,
+     "lfm_v": 2,
+     "spotify_id": "7rtsnt9kF5ku5Ro0RJwN2w",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "B6",
+     "title": "失われた地平線からシェアー・ザ・ジョイ = Lost Horizon Share The Joy",
+     "artist": "Shigeo Sekito",
+     "duration": "2:47",
+     "cue_in": "0:00*",
+     "cue_out": "2:27*",
+     "looked_up": "2026-11-28",
+     "lookup_v": 4,
+     "bpm": "91*",
+     "camelot": "5B*",
+     "tried": [
+      {
+       "search": "song:失われた地平線からシェアー・ザ・ジョイ = Lost Horizon Share The Joy artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:失われた地平線からシェアー・サ・ショイ = Lost Horizon Share The Joy artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:失われた地平線からシェアー・サ・ショイ artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Lost Horizon Share The Joy artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "失われた地平線からシェアー・サ・ショイ = Lost Horizon Share The Joy",
+       "found": []
+      },
+      {
+       "search": "song:失われた地平線からシェアー・サ・ショイ = Lost Horizon Share The Joy artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:失われた地平線からシェアー・サ・ショイ = Lost Horizon Share The Joy artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:失われた地平線からシェアー・サ・ショイ artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "song:Lost Horizon Share The Joy artist:Shigeo Sekito",
+       "found": []
+      },
+      {
+       "search": "失われた地平線からシェアー・サ・ショイ = Lost Horizon Share The Joy",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": null,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": 196,
+     "lfm_plays": 591,
+     "lfm_v": 2,
+     "spotify_id": "19Ve27z5CLscpWV3L9R4IL",
+     "source": "ReccoBeats",
+     "rb_v": 1
     }
    ]
   },
