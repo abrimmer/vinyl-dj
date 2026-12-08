@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:19+00:00",
+ "updated": "2026-12-08T13:24+00:00",
  "spotify_resume_at": 1793111104.9769309,
  "source": "Discogs + GetSongBPM.com",
  "releases": [
@@ -65379,6 +65379,322 @@
    ]
   },
   {
+   "id": 26297240,
+   "title": "Plastic Beach",
+   "artist": "Gorillaz",
+   "year": 2023,
+   "genres": [
+    "Electronic",
+    "Hip Hop",
+    "Pop"
+   ],
+   "styles": [
+    "Leftfield",
+    "Electro",
+    "Hip Hop",
+    "Synth-pop"
+   ],
+   "label": "Plaza Independencia Música",
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/JXNMRCUALWv4Gf0DQSuSihm8PQt-0cJqmlVRD4L2bnI/rs:fit/g:sm/q:90/h:515/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mjk3/MjQwLTE2ODIxMTE5/NDItMjkxNS5qcGVn.jpeg",
+   "thumb": "https://i.discogs.com/CTsX5jAuOSEImkJlbFf9oDim5ukhxSChuEl7VOJyBfI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mjk3/MjQwLTE2ODIxMTE5/NDItMjkxNS5qcGVn.jpeg",
+   "folder": "Uncategorized",
+   "added": "2026-12-08T04:17:45-08:00",
+   "url": "https://www.discogs.com/release/26297240",
+   "master_id": 231219,
+   "orig_year": 2010,
+   "tracks": [
+    {
+     "pos": "A1",
+     "title": "Orchestral Intro",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "161",
+     "camelot": "12B",
+     "dz_rank": 409566,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "A2",
+     "title": "Welcome To The World Of The Plastic Beach",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "88",
+     "camelot": "10B",
+     "dz_rank": 482557,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "A3",
+     "title": "White Flag",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "102",
+     "camelot": "8B",
+     "dz_rank": 455170,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "A4",
+     "title": "Rhinestone Eyes",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "92",
+     "camelot": "1A",
+     "dz_rank": 761676,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "B1",
+     "title": "Stylo",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "103",
+     "camelot": "3A",
+     "dz_rank": 613340,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "B2",
+     "title": "Superfast Jellyfish",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "83",
+     "camelot": "9B",
+     "dz_rank": 495475,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "B3",
+     "title": "Empire Ants",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "103",
+     "camelot": "5A",
+     "dz_rank": 702717,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "B4",
+     "title": "Glitter Freeze",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "90",
+     "camelot": "8B",
+     "dz_rank": 433238,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "C1",
+     "title": "Some Kind Of Nature",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "99",
+     "camelot": "6B",
+     "dz_rank": 462168,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "C2",
+     "title": "On Melancholy Hill",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "123",
+     "camelot": "10B",
+     "dz_rank": 849357,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "C3",
+     "title": "Broken",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "161",
+     "camelot": "9A",
+     "dz_rank": 516411,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "C4",
+     "title": "Sweepstakes",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "138",
+     "camelot": "4A",
+     "dz_rank": 386877,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "D1",
+     "title": "Plastic Beach",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "92",
+     "camelot": "8B",
+     "dz_rank": 715314,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "D2",
+     "title": "To Binge",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "103",
+     "camelot": "10B",
+     "dz_rank": 460883,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "D3",
+     "title": "Cloud Of Unknowing",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "66",
+     "camelot": "9B",
+     "dz_rank": 388679,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    },
+    {
+     "pos": "D4",
+     "title": "Pirate Jet",
+     "artist": "Gorillaz",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "96",
+     "camelot": "3A",
+     "dz_rank": 445173,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2
+    }
+   ]
+  },
+  {
    "id": 36594097,
    "title": "पर्वत (The Mountain)",
    "artist": "Gorillaz",
@@ -78018,6 +78334,546 @@
      "lfm_plays": 4204,
      "lfm_v": 2,
      "lfm_q": 1
+    }
+   ]
+  },
+  {
+   "id": 30709658,
+   "title": "Cosmos Giants",
+   "artist": "Janko Nilovic",
+   "year": 2024,
+   "genres": [
+    "Jazz",
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Jazz-Funk",
+    "Psychedelic"
+   ],
+   "label": "Broc Recordz",
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/0V9CLRNBbB5qEM5mxBlvgM7zxtFh7Qt2-vP3_6Pi1PI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzA5/NjU4LTE3MTYwMTk2/NjMtMjExNy5qcGVn.jpeg",
+   "thumb": "https://i.discogs.com/tKNWK7gu-BTPMGfJcainQ3rlnq2c15enzBfJ-QD8sKA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzA5/NjU4LTE3MTYwMTk2/NjMtMjExNy5qcGVn.jpeg",
+   "folder": "Uncategorized",
+   "added": "2026-12-08T04:17:00-08:00",
+   "url": "https://www.discogs.com/release/30709658",
+   "master_id": 3490400,
+   "orig_year": 2024,
+   "tracks": [
+    {
+     "pos": "A1",
+     "title": "Starfall",
+     "artist": "Janko Nilovic",
+     "duration": "2:35",
+     "cue_in": "0:00*",
+     "cue_out": "2:15*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "88*",
+     "camelot": "9B*",
+     "tried": [
+      {
+       "search": "song:Starfall artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:Starfall artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "Starfall",
+       "found": [
+        "Starfall - Dragonland",
+        "Starfall - Michal Menert",
+        "Starfall - Aurosonic"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 182900,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "0JODdRt8yqH48AqsTCsqst",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "A2",
+     "title": "Full Metal",
+     "artist": "Janko Nilovic",
+     "duration": "1:45",
+     "cue_in": "0:00*",
+     "cue_out": "1:25*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "140*",
+     "camelot": "10A*",
+     "tried": [
+      {
+       "search": "song:Full Metal artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:Full Metal artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "Full Metal",
+       "found": [
+        "Full Metal Dipshit - Machine Girl",
+        "Full Metal Bree - Buck-O-Nine",
+        "Full Metal Bree - Buck-O-Nine"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 167538,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "19de1bJol2omumonh50Xap",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "A3",
+     "title": "Really Hot",
+     "artist": "Janko Nilovic",
+     "duration": "2:19",
+     "cue_in": "0:00*",
+     "cue_out": "1:59*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "95*",
+     "camelot": "12A*",
+     "tried": [
+      {
+       "search": "song:Really Hot artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:Really Hot artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "Really Hot",
+       "found": [
+        "Really Hot - Only Child"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 175577,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "3ta4wqRmxXbdpSzRVN3028",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "A4",
+     "title": "Inner Space",
+     "artist": "Janko Nilovic",
+     "duration": "3:01",
+     "cue_in": "0:00*",
+     "cue_out": "2:41*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "84*",
+     "camelot": "3A*",
+     "tried": [
+      {
+       "search": "song:Inner Space artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:Inner Space artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "Inner Space",
+       "found": [
+        "Inner Space - Freddie Hubbard",
+        "Inner Space - Cosmosis",
+        "Inner Space - The Residents"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 159664,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "3uw8Sk6FT8iY7vYNJe3nMi",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "A5",
+     "title": "Smooth Sailing",
+     "artist": "Janko Nilovic",
+     "duration": "2:47",
+     "cue_in": "0:00*",
+     "cue_out": "2:27*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "95*",
+     "camelot": "7B*",
+     "tried": [
+      {
+       "search": "song:Smooth Sailing artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:Smooth Sailing artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "Smooth Sailing",
+       "found": [
+        "Smooth Sailing - Pete Rock",
+        "Smooth Sailing - The Morning Of",
+        "Smooth Sailing - Najee"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 138375,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "0OSwYgaW5M7gwaH8rsAfZD",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "A6",
+     "title": "Lost Temple",
+     "artist": "Janko Nilovic",
+     "duration": "2:09",
+     "cue_in": "0:00*",
+     "cue_out": "1:49*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "100*",
+     "camelot": "10A*",
+     "tried": [
+      {
+       "search": "song:Lost Temple artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:Lost Temple artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "Lost Temple",
+       "found": [
+        "Lost Temple - Panda Dub",
+        "Lost Temple - David Arkenstone",
+        "Lost Temples - Antalio"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 117279,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "4tH82YTfXxeoN3HPdmcmOs",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "A7 ",
+     "title": "Night Drums",
+     "artist": "Janko Nilovic",
+     "duration": "1:58",
+     "cue_in": "0:00*",
+     "cue_out": "1:38*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "171*",
+     "camelot": "8B*",
+     "tried": [
+      {
+       "search": "song:Night Drums artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:Night Drums artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "Night Drums",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 131378,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "16XyNqBObTWCMn0aFfX2GZ",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "B1",
+     "title": "(Wind From) Mount Everest",
+     "artist": "Janko Nilovic",
+     "duration": "2:57",
+     "cue_in": "0:00*",
+     "cue_out": "2:37*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "94*",
+     "camelot": "3B*",
+     "tried": [
+      {
+       "search": "song:(Wind From) Mount Everest artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:Mount Everest artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "Mount Everest",
+       "found": [
+        "Mount Everest - Labrinth",
+        "Mount Everest - Teenage Fanclub",
+        "Mount Everest - Christina Stürmer"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 139113,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "5vFdDpSGkSIwcfqQNi5IHa",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "B2",
+     "title": "Location",
+     "artist": "Janko Nilovic",
+     "duration": "1:01",
+     "cue_in": "0:00*",
+     "cue_out": "0:41*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "92*",
+     "camelot": "11A*",
+     "tried": [
+      {
+       "search": "song:Location artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:Location artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "Location",
+       "found": [
+        "Location - Playboi Carti",
+        "Location - Khalid",
+        "Location - Freelance Whales"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 48666,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "1CBPO0UcVSQvYCDzR7pGCY",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "B3",
+     "title": "North Star",
+     "artist": "Janko Nilovic",
+     "duration": "3:30",
+     "cue_in": "0:00*",
+     "cue_out": "3:10*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "97*",
+     "camelot": "9A*",
+     "tried": [
+      {
+       "search": "song:North Star artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:North Star artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "North Star",
+       "found": [
+        "North Star - The Rippingtons",
+        "North Star - Robert Fripp",
+        "North Star - DJ Mehdi"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 91900,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "1tVsma5gSKNKmSy7LZV9GQ",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "B4",
+     "title": "Etheor",
+     "artist": "Janko Nilovic",
+     "duration": "3:12",
+     "cue_in": "0:00*",
+     "cue_out": "2:52*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "91*",
+     "camelot": "3A*",
+     "tried": [
+      {
+       "search": "song:Etheor artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:Etheor artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "Etheor",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 111361,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "4UMXywcbDF6CbXwMAE4XAf",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "B5",
+     "title": "Stuck In The Void",
+     "artist": "Janko Nilovic",
+     "duration": "2:04",
+     "cue_in": "0:00*",
+     "cue_out": "1:44*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "141*",
+     "camelot": "7B*",
+     "tried": [
+      {
+       "search": "song:Stuck In The Void artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:Stuck In The Void artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "Stuck In The Void",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 83390,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "42vPvV9LDxaMSoy2N4lBOI",
+     "source": "ReccoBeats",
+     "rb_v": 1
+    },
+    {
+     "pos": "B6",
+     "title": "Through The Fingers",
+     "artist": "Janko Nilovic",
+     "duration": "4:38",
+     "cue_in": "0:00*",
+     "cue_out": "4:18*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "99*",
+     "camelot": "3A*",
+     "tried": [
+      {
+       "search": "song:Through The Fingers artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "song:Through The Fingers artist:Janko Nilovic",
+       "found": []
+      },
+      {
+       "search": "Through The Fingers",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 126928,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "2ISksbCmIQCfHXMFZkFFJv",
+     "source": "ReccoBeats",
+     "rb_v": 1
     }
    ]
   },
@@ -119696,6 +120552,340 @@
      "lfm_plays": 26673,
      "lfm_v": 2,
      "lfm_q": 1
+    }
+   ]
+  },
+  {
+   "id": 36942891,
+   "title": "Psyché II",
+   "artist": "Psyché",
+   "year": 2026,
+   "genres": [
+    "Electronic",
+    "Jazz",
+    "Funk / Soul",
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Italo-Disco",
+    "Afrobeat",
+    "Psychedelic"
+   ],
+   "label": "Four Flies Records",
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/W5pIykYpyxG7UFEHUIxc9nSVJAWeDg-0uIbb9uIt5a8/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTQy/ODkxLTE3NzUwNTMx/NjEtNjA0MC5qcGVn.jpeg",
+   "thumb": "https://i.discogs.com/X-VDO3MLT5yltieJt2gt3v4TIKhy3tAZ89HQcBp3Fek/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTQy/ODkxLTE3NzUwNTMx/NjEtNjA0MC5qcGVn.jpeg",
+   "folder": "Uncategorized",
+   "added": "2026-12-08T04:17:22-08:00",
+   "url": "https://www.discogs.com/release/36942891",
+   "master_id": null,
+   "orig_year": 2026,
+   "tracks": [
+    {
+     "pos": "A1",
+     "title": "Nyama",
+     "artist": "Psyché",
+     "duration": "4:08",
+     "cue_in": "0:00*",
+     "cue_out": "3:48*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Nyama artist:Psyché",
+       "found": []
+      },
+      {
+       "search": "song:Nyama artist:Psyche",
+       "found": []
+      },
+      {
+       "search": "Nyama",
+       "found": [
+        "Nyama Toutou - Nahawa Doumbia",
+        "Nyama Yekugocha - Rattlemouth",
+        "Nyamaland - Andrzej Kurylewicz Quintet"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 53334,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "45dfjTEx4uMlbjy1d41vAP",
+     "rb_v": 1
+    },
+    {
+     "pos": "A2",
+     "title": "Hurriya (We Must Resist)",
+     "artist": "Psyché",
+     "duration": "3:26",
+     "cue_in": "0:00*",
+     "cue_out": "3:06*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Hurriya (We Must Resist) artist:Psyché",
+       "found": []
+      },
+      {
+       "search": "song:Hurriya artist:Psyche",
+       "found": []
+      },
+      {
+       "search": "Hurriya",
+       "found": [
+        "Hurriya - The Violet Tribe",
+        "Hurriya - Casa del vento",
+        "Hurriya - Al-Yaman"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 135014,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "0Qm6jnq4ukP8v5Ehr1cPwp",
+     "rb_v": 1
+    },
+    {
+     "pos": "A3",
+     "title": "Yagé",
+     "artist": "Psyché",
+     "duration": "4:10",
+     "cue_in": "0:00*",
+     "cue_out": "3:50*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Yagé artist:Psyché",
+       "found": []
+      },
+      {
+       "search": "song:Yage artist:Psyche",
+       "found": []
+      },
+      {
+       "search": "Yage",
+       "found": [
+        "Yage - Entheogenic",
+        "Yage - The Future Sound of London",
+        "Yage - Quantec"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 199601,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "1ZQjvP6QQeh83gSw4nq7EN",
+     "rb_v": 1
+    },
+    {
+     "pos": "A4",
+     "title": "Cumana Dub",
+     "artist": "Psyché",
+     "duration": "5:44",
+     "cue_in": "0:00*",
+     "cue_out": "5:24*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Cumana Dub artist:Psyché",
+       "found": []
+      },
+      {
+       "search": "song:Cumana Dub artist:Psyche",
+       "found": []
+      },
+      {
+       "search": "Cumana Dub",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 34404,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "4EkxzwyU1bdFFNbRArSEyu",
+     "rb_v": 1
+    },
+    {
+     "pos": "B1",
+     "title": "Sabir",
+     "artist": "Psyché",
+     "duration": "3:38",
+     "cue_in": "0:00*",
+     "cue_out": "3:18*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Sabir artist:Psyché",
+       "found": []
+      },
+      {
+       "search": "song:Sabir artist:Psyche",
+       "found": []
+      },
+      {
+       "search": "Sabir",
+       "found": [
+        "Sabır - Göksel",
+        "Sabır - İbrahim Erkal",
+        "Sabır - Ozan Çolakoğlu"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 74382,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "688dabouhU7oKZDBsc9zlG",
+     "rb_v": 1
+    },
+    {
+     "pos": "B2",
+     "title": "Tropikal Halal",
+     "artist": "Psyché",
+     "duration": "5:14",
+     "cue_in": "0:00*",
+     "cue_out": "4:54*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Tropikal Halal artist:Psyché",
+       "found": []
+      },
+      {
+       "search": "song:Tropikal Halal artist:Psyche",
+       "found": []
+      },
+      {
+       "search": "Tropikal Halal",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 45108,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "3KIYpbRm2rCGTv7ITMe5LE",
+     "rb_v": 1
+    },
+    {
+     "pos": "B3",
+     "title": "Yallah!",
+     "artist": "Psyché",
+     "duration": "4:43",
+     "cue_in": "0:00*",
+     "cue_out": "4:23*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Yallah! artist:Psyché",
+       "found": []
+      },
+      {
+       "search": "song:Yallah! artist:Psyche",
+       "found": []
+      },
+      {
+       "search": "Yallah!",
+       "found": [
+        "Yallah! - MC Rene"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 131602,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "69Vjr89bqmxNI0CO8TCeAW",
+     "rb_v": 1
+    },
+    {
+     "pos": "B4",
+     "title": "Sahra Azul",
+     "artist": "Psyché",
+     "duration": "5:08",
+     "cue_in": "0:00*",
+     "cue_out": "4:48*",
+     "looked_up": "2026-12-08",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Sahra Azul artist:Psyché",
+       "found": []
+      },
+      {
+       "search": "song:Sahra Azul artist:Psyche",
+       "found": []
+      },
+      {
+       "search": "Sahra Azul",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 25167,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "38rOD8HoasDoG1wC5YysJF",
+     "rb_v": 1
     }
    ]
   },
