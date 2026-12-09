@@ -1,21 +1,9 @@
 Finished
-13:19:58 Collection: 648 items
-13:20:04 Records: 648
-13:22:39 Fallback checks this run: 21
-13:22:40 Deezer check 'Janko Nilovic - Starfall': {'data': [{'id': 2742596351, 'readable': True, 'title': 'Starfall', 'title_short': 'Starfall', 'title_version': '', 'isrc': 'FR9W12404300', 'link': 'https://www.deezer.com/track/2742596351', 'duration': 155, 'rank': 182900, 'explicit_lyrics': False, 'explicit_content_lyrics': 0, 'explicit_content_co
-13:22:40 Deezer track 2742596351 bpm=0 error=None
-13:22:41 Deezer check 'Janko Nilovic - Full Metal': {'data': [{'id': 2742596361, 'readable': True, 'title': 'Full Metal', 'title_short': 'Full Metal', 'title_version': '', 'isrc': 'FR9W12404301', 'link': 'https://www.deezer.com/track/2742596361', 'duration': 105, 'rank': 167538, 'explicit_lyrics': False, 'explicit_content_lyrics': 0, 'explicit_conten
-13:22:41 Deezer track 2742596361 bpm=0 error=None
-13:22:42 Deezer check 'Janko Nilovic - Really Hot': {'data': [{'id': 2742596371, 'readable': True, 'title': 'Really Hot', 'title_short': 'Really Hot', 'title_version': '', 'isrc': 'FR9W12404302', 'link': 'https://www.deezer.com/track/2742596371', 'duration': 140, 'rank': 175577, 'explicit_lyrics': False, 'explicit_content_lyrics': 0, 'explicit_conten
-13:22:42 Deezer track 2742596371 bpm=0 error=None
-13:22:43 Deezer track 2742596381 bpm=0 error=None
-13:22:44 Deezer track 2742596391 bpm=0 error=None
-13:23:01 Deezer checks this run: 21, found: 0
-13:23:23 Popularity checks this run: 37, found: 37
-13:23:24 Last.fm 'Janko Nilovic - Starfall': None
-13:23:24 Last.fm 'Janko Nilovic - Full Metal': None
-13:23:24 Last.fm 'Janko Nilovic - Really Hot': None
-13:23:34 Last.fm checks this run: 37, found: 0
-13:24:01 ReccoBeats 200: {'content': [{'id': 'f5129923-7d1f-414b-ba31-d227f9cd1742', 'href': 'https://open.spotify.com/track/4tH82YTfXxeoN3HPdmcmOs', 'isrc': 'FR9W12404305', 'acousticness': 0.0191, 'danceability': 0.707, 'energy': 0.755, 'instrumentalness': 0.894, 'key': 11, 'liveness': 0.0631, 'loudness': -9.806, 'mode': 0
-13:24:01 ReccoBeats checks this run: 21, found: 13
-13:24:01 Lookups this run: 79. Tracks still to look up: 0 (popularity: 0).
+00:47:52 Collection: 648 items
+00:47:52 Records: 648
+00:47:52 Fallback checks this run: 0
+00:47:52 Deezer checks this run: 0, found: 0
+00:47:52 Popularity checks this run: 0, found: 0
+00:47:52 Last.fm checks this run: 0, found: 0
+00:47:53 ReccoBeats checks this run: 0, found: 0
+00:47:53 Lookups this run: 0. Tracks still to look up: 0 (popularity: 0).
