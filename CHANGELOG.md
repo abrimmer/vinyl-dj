@@ -25,3 +25,4 @@ kept separately and is never rolled back by a revert.
 | 0.17 | 11 Nov 2026 | `d439581` | Tempo control: half/double-time jumps off by default; Tempo path rule (Hold near first BPM / Ramp to end BPM / Free) |
 | 0.18 | 11 Nov 2026 | `d1474c5` | Setlist page no longer redraws/jumps to top after each sync (only redraws when another device changed something, never mid-typing; keeps scroll position); empty slots can be dragged and deleted (✕); ticks move with their slot |
 | 0.19 | 15 Nov 2026 | `2803e2f` | Spotify export fixed for Spotify's Feb 2026 API changes (new playlist endpoints) |
+| 0.20 | 20 Dec 2026 | `5a6a78c` | Shelf filing system in the app: shelf spot number on each cover (box in the genre colour, "–" = not filed yet), genre chips = the 21 shelf genres, sub genre dropdown (Discogs styles, narrowed to the chosen genre), Sort: Shelf (genre) = shelf order, album page shows spot + filing code. Data: `data/shelf.json`. Revert to 0.19 if it misbehaves. |
