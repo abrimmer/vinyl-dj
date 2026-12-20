@@ -45,6 +45,14 @@
   .chip { flex: none; border: 1px solid var(--line); background: none; border-radius: 999px; padding: 4px 10px;
     font-size: 13px; color: var(--muted); cursor: pointer; }
   .chip.on { background: var(--accent); border-color: var(--accent); color: #111; font-weight: 600; }
+  .chip .gd { display: inline-block; width: 9px; height: 9px; border-radius: 3px; margin-right: 6px; vertical-align: 0; }
+  .chip.g.on { background: var(--gc); border-color: var(--gc); color: var(--gt); }
+  .chip.g.on .gd { display: none; }
+  .subsel { flex: none; font-size: 13px; padding: 4px 10px; border-radius: 999px; }
+  .card .shelf { position: absolute; top: 6px; right: 6px; min-width: 24px; height: 24px; padding: 0 6px; border-radius: 6px;
+    font: 700 13px/24px Archivo, system-ui, sans-serif; text-align: center; box-shadow: 0 1px 4px rgba(0,0,0,.45); pointer-events: none; }
+  .album-head .shelfline { display: inline-flex; align-items: center; gap: 8px; margin: 6px 0 2px; font-size: 13px; }
+  .album-head .shelfline b { min-width: 24px; height: 24px; padding: 0 6px; border-radius: 6px; font: 700 13px/24px Archivo, system-ui, sans-serif; text-align: center; }
   main { max-width: 1200px; margin: 0 auto; padding: 16px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; }
   .card { background: none; border: 0; padding: 0; text-align: left; cursor: pointer;
@@ -100,7 +108,7 @@
   .stackbar .lbl { flex: 1 1 auto; color: var(--muted); }
   .stackbar .lbl b { color: var(--text); }
   .card { position: relative; }
-  .card .ck { position: absolute; top: 6px; right: 6px; width: 26px; height: 26px; border-radius: 50%; display: none;
+  .card .ck { position: absolute; top: 6px; left: 6px; width: 26px; height: 26px; border-radius: 50%; display: none;
     align-items: center; justify-content: center; background: var(--accent); color: #111; font-weight: 800; font-size: 15px; }
   .card.in-stack .ck { display: flex; }
   .card.in-stack img, .card.in-stack .cover-ph { outline: 3px solid var(--accent); outline-offset: -3px; }
@@ -325,7 +333,7 @@
     <select id="sort" aria-label="Sort">
       <option value="artist">Sort: Artist</option><option value="album">Sort: Album</option>
       <option value="added">Sort: Recently added</option><option value="year">Sort: Year (first release)</option>
-      <option value="genre">Sort: Genre</option><option value="random">Sort: Random</option>
+      <option value="genre">Sort: Shelf (genre)</option><option value="random">Sort: Random</option>
     </select>
     <div class="seg" id="range" title="Your turntable pitch range">
       <button data-r="8">±8%</button><button data-r="16">±16%</button><button data-r="24">±24%</button>
@@ -346,7 +354,7 @@
 <footer>
   BPM and key data by <a href="https://getsongbpm.com" target="_blank" rel="noopener">GetSongBPM.com</a> ·
   Collection from <a href="https://www.discogs.com/user/abrimmer/collection" target="_blank" rel="noopener">Discogs</a> ·
-  <span id="updated"></span> · Setwright v0.19<br>* = unsure / estimated · manual entries and setlists are saved on this device
+  <span id="updated"></span> · Setwright v0.20<br>* = unsure / estimated · manual entries and setlists are saved on this device
 </footer>
 
 <script>
@@ -358,7 +366,8 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
 };
 let DATA = [], TRACKS = [], BYKEY = {}, BASE = {}, VIEW = "records", STACK = [];
-let RANGE = store.get("range", 8), STYLES = new Set(store.get("styles", []));
+let RANGE = store.get("range", 8), GENRES = new Set(store.get("shelfGenres", [])), SUB = store.get("subStyle", "");
+let SHELF = { genres: [], recs: {}, styleMap: {} }, GENRE = {};
 let EDITS = store.get("edits", {}), SETLISTS = store.get("setlists", []), STYLE_EDITS = store.get("styleEdits", {});
 let DELETED = new Set(store.get("deletedSets", [])), FWD = [];
 // Crates: saved groups of records. The crate with id "table" is the live stack (records on the table now).
@@ -499,7 +508,8 @@ function lookupLinks(t) {
 async function load() {
   const [c, e] = await Promise.all([
     fetch("data/collection.json", { cache: "no-store" }).then(r => r.json()),
-    fetch("data/edits.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+    fetch("data/edits.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+    fetch("data/shelf.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(s => { if (s) SHELF = s; })
   ]);
   DATA = c.releases || [];
   for (const r of DATA) r.discogsStyles = (r.styles || []).slice();
@@ -509,7 +519,7 @@ async function load() {
     BASE[k] = { bpm: t.bpm, camelot: t.camelot, cue_in: t.cue_in, cue_out: t.cue_out };
     TRACKS.push(t); BYKEY[k] = t;
   }
-  applyEdits(); applyStyleEdits();
+  applyEdits(); applyStyleEdits(); applyShelf();
   $("#updated").textContent = c.updated ? "Updated " + new Date(c.updated).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : "";
   // Baseline = tracks GetSongBPM didn't have; progress = how many of those the other sources have checked
   const miss = TRACKS.filter(t => !BASE[tkey(t)].bpm || t.source), done = miss.filter(t => (t.fb_v || 0) >= 1).length;
@@ -572,7 +582,23 @@ function applyEdits() {
     if (EDITS[k]) { Object.assign(t, EDITS[k]); t.manual = true; } }
 }
 const usable = t => num(t.bpm) && cam(t.camelot);
-const styleOk = r => !STYLES.size || (r.styles || []).some(s => STYLES.has(s));
+// ---------- shelf genres (filing system) ----------
+// Each record gets its shelf genre + shelf spot from data/shelf.json. Records not on the shelf list yet:
+// same artist → that artist's genre and spot; otherwise the first style that maps to a genre, no spot ("–").
+function lightText(hex) { const n = parseInt(hex.slice(1), 16), r = n >> 16, g = n >> 8 & 255, b = n & 255;
+  return (0.299 * r + 0.587 * g + 0.114 * b) > 150 ? "#111" : "#fff"; }
+function applyShelf() {
+  GENRE = Object.fromEntries((SHELF.genres || []).map(g => [g.n, { ...g, fg: lightText(g.hex) }]));
+  const byArtist = {};
+  for (const r of DATA) { const s = SHELF.recs[r.id]; if (s) byArtist[r.artist] = s; }
+  for (const r of DATA) {
+    let s = SHELF.recs[r.id] || byArtist[r.artist];
+    if (!s) { const st = (r.styles || []).find(x => SHELF.styleMap[x]); s = st ? { g: SHELF.styleMap[st], s: null } : null; }
+    r.shelf = s && GENRE[s.g] ? { ...s, spot: SHELF.recs[r.id] ? s.s : (byArtist[r.artist] ? s.s : null) } : null;
+  }
+}
+const shelfTag = r => r.shelf ? `<span class="shelf" style="background:${GENRE[r.shelf.g].hex};color:${GENRE[r.shelf.g].fg}" title="Shelf spot ${r.shelf.spot ?? "– (not filed yet)"} · ${esc(GENRE[r.shelf.g].name)}${r.shelf.c ? " · " + esc(r.shelf.c) : ""}">${r.shelf.spot ?? "–"}</span>` : "";
+const styleOk = r => (!GENRES.size || (r.shelf && GENRES.has(r.shelf.g))) && (!SUB || (r.styles || []).includes(SUB));
 
 // ---------- top level views ----------
 function setView(v) {
@@ -587,16 +613,22 @@ function allStyles() {
   return Object.keys(count).sort((a, b) => count[b] - count[a]);
 }
 function renderChips() {
-  const count = {};
-  for (const r of DATA) for (const s of new Set(r.styles || [])) count[s] = (count[s] || 0) + 1;
-  const all = Object.keys(count).sort((a, b) => count[b] - count[a]);
-  $("#chips").innerHTML = (STYLES.size ? `<button class="chip" data-s="">✕ Clear</button>` : "") +
-    all.map(s => `<button class="chip ${STYLES.has(s) ? "on" : ""}" data-s="${esc(s)}">${esc(s)} <span style="opacity:.6">${count[s]}</span></button>`).join("");
+  const gc = {}; for (const r of DATA) if (r.shelf) gc[r.shelf.g] = (gc[r.shelf.g] || 0) + 1;
+  const pool = DATA.filter(r => !GENRES.size || (r.shelf && GENRES.has(r.shelf.g)));
+  const sc = {}; for (const r of pool) for (const s of new Set(r.styles || [])) sc[s] = (sc[s] || 0) + 1;
+  if (SUB && !sc[SUB]) { SUB = ""; store.set("subStyle", ""); }
+  const subs = Object.keys(sc).sort((a, b) => sc[b] - sc[a] || a.localeCompare(b));
+  $("#chips").innerHTML = ((GENRES.size || SUB) ? `<button class="chip" data-g="">✕ Clear</button>` : "") +
+    (SHELF.genres || []).filter(g => gc[g.n]).map(g => { const G = GENRE[g.n];
+      return `<button class="chip g ${GENRES.has(g.n) ? "on" : ""}" data-g="${g.n}" style="--gc:${G.hex};--gt:${G.fg}"><span class="gd" style="background:${G.hex}"></span>${esc(g.name)} <span style="opacity:.6">${gc[g.n]}</span></button>`; }).join("") +
+    `<select class="subsel" id="subSel" aria-label="Sub genre"><option value="">${GENRES.size ? "All sub genres in this genre" : "All sub genres"}</option>
+      ${subs.map(s => `<option value="${esc(s)}"${s === SUB ? " selected" : ""}>${esc(s)} (${sc[s]})</option>`).join("")}</select>`;
+  $("#subSel").onchange = e => { SUB = e.target.value; store.set("subStyle", SUB); renderChips(); renderGrid(); };
 }
 $("#chips").onclick = e => {
   const c = e.target.closest(".chip"); if (!c) return;
-  const s = c.dataset.s; if (!s) STYLES.clear(); else STYLES.has(s) ? STYLES.delete(s) : STYLES.add(s);
-  store.set("styles", [...STYLES]); renderChips(); renderGrid();
+  const g = c.dataset.g; if (!g) { GENRES.clear(); SUB = ""; store.set("subStyle", ""); } else GENRES.has(g) ? GENRES.delete(g) : GENRES.add(g);
+  store.set("shelfGenres", [...GENRES]); renderChips(); renderGrid();
 };
 
 function renderGrid() {
@@ -607,8 +639,10 @@ function renderGrid() {
   // Each entry = a record plus the heading it sits under
   let rows;
   if (by === "genre") {
-    rows = list.flatMap(r => (r.styles.length ? r.styles.slice(0, 3) : ["No style"]).filter(g => !STYLES.size || STYLES.has(g) || !r.styles.some(x => STYLES.has(x))).map(g => ({ r, g })));
-    rows.sort((a, b) => a.g.localeCompare(b.g) || A(a.r).localeCompare(A(b.r)));
+    // Shelf order: genre, then filing code (letter, code as 4 digits), then year
+    const K = r => { const [l, n] = (r.shelf?.c || "").split(" "); return (r.shelf?.g || "99") + (l || "~") + (n || "9999").padEnd(4, "0"); };
+    rows = list.map(r => ({ r, g: r.shelf ? GENRE[r.shelf.g].name : "Not on the shelf list" }));
+    rows.sort((a, b) => K(a.r).localeCompare(K(b.r)) || Y(a.r) - Y(b.r) || A(a.r).localeCompare(A(b.r)));
   } else if (by === "random") {
     if (!renderGrid.order || renderGrid.order.size !== DATA.length) { renderGrid.order = new Map(DATA.map(r => [r.id, Math.random()])); }
     rows = list.map(r => ({ r, g: "" })).sort((a, b) => renderGrid.order.get(a.r.id) - renderGrid.order.get(b.r.id));
@@ -629,10 +663,10 @@ function renderGrid() {
     rows = list.map(r => ({ r, g: head(r) }));
   }
   let last = null;
-  $("#view").innerHTML = stackBar() + `<div class="count">${list.length} records${by === "genre" ? " (shown under up to 3 styles each)" : ""} · data updated ${esc($("#updated").textContent.replace("Updated ", ""))}${STYLES.size ? " · any of: " + esc([...STYLES].join(", ")) : ""}
+  $("#view").innerHTML = stackBar() + `<div class="count">${list.length} records${by === "genre" ? " (shelf order)" : ""} · data updated ${esc($("#updated").textContent.replace("Updated ", ""))}${GENRES.size ? " · " + esc([...GENRES].map(g => GENRE[g]?.name).join(", ")) : ""}${SUB ? " · " + esc(SUB) : ""}
     ${by === "random" ? ` · <a href="#" id="reshuffle">Shuffle again</a>` : ""}</div>
     <div class="grid">${rows.map(({ r, g }) => (g && g !== last ? `<div class="sep">${esc(last = g)}</div>` : "") + `
-    <button class="card${inTable(r.id) ? " in-stack" : ""}" data-id="${r.id}"><span class="ck">✓</span>
+    <button class="card${inTable(r.id) ? " in-stack" : ""}" data-id="${r.id}"><span class="ck">✓</span>${shelfTag(r)}
       ${r.cover ? `<img loading="lazy" src="${esc(r.cover)}" alt="">` : `<div class="cover-ph"></div>`}
       <div class="t">${statusDot(r)}${esc(r.title)}</div>
       <div class="a">${esc(r.artist)}${r.orig_year || r.year ? " · " + esc(r.orig_year || r.year) : ""}</div>
@@ -786,6 +820,7 @@ function showAlbum(r, push = true) {
         <h2>${esc(r.title)}</h2>
         <div class="sub" style="margin-bottom:4px">${statusDot(r)}${STATUS_TEXT[dataStatus(r)]} (${r.tracks.filter(usable).length} of ${r.tracks.length} tracks)</div>
         <div class="muted">${esc([yr ? yr + reissue : "", r.label, r.format].filter(Boolean).join(" · "))}</div>
+        ${r.shelf ? `<div class="shelfline"><b style="background:${GENRE[r.shelf.g].hex};color:${GENRE[r.shelf.g].fg}">${r.shelf.spot ?? "–"}</b>${r.shelf.spot ? "Shelf spot " + r.shelf.spot : "Not filed yet"} · ${esc(GENRE[r.shelf.g].name)}${r.shelf.c ? " · " + esc(r.shelf.c) : ""}</div>` : ""}
         <div class="tags">${(r.genres || []).map(s => `<span class="tag">${esc(s)}</span>`).join("")}${(r.styles || []).map(s => `<span class="tag" style="color:var(--text)">${esc(s)}</span>`).join("")}
           <button class="btn small" id="editStyles">✎ Edit styles</button></div>
         <div id="styleEditor"></div>
