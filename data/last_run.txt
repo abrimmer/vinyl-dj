@@ -1,9 +1,21 @@
 Finished
-09:03:27 Collection: 648 items
-09:03:27 Records: 648
-09:03:27 Fallback checks this run: 0
-09:03:27 Deezer checks this run: 0, found: 0
-09:03:27 Popularity checks this run: 0, found: 0
-09:03:27 Last.fm checks this run: 0, found: 0
-09:03:28 ReccoBeats checks this run: 0, found: 0
-09:03:28 Lookups this run: 0. Tracks still to look up: 0 (popularity: 0).
+19:04:58 Collection: 649 items
+19:05:00 Records: 649
+19:10:45 Fallback checks this run: 12
+19:10:46 Deezer check 'Oiseaux-Tempête - Canyons': {'data': [{'id': 870775792, 'readable': True, 'title': 'Canyons', 'title_short': 'Canyons', 'title_version': '', 'isrc': 'FR10S2006223', 'link': 'https://www.deezer.com/track/870775792', 'duration': 125, 'rank': 60346, 'explicit_lyrics': False, 'explicit_content_lyrics': 0, 'explicit_content_cover':
+19:10:46 Deezer track 870775792 bpm=0 error=None
+19:10:47 Deezer check 'Oiseaux-Tempête - Cité Nocturne': {'data': [{'id': 870775802, 'readable': True, 'title': 'Cité nocturne', 'title_short': 'Cité nocturne', 'title_version': '', 'isrc': 'FR10S2006224', 'link': 'https://www.deezer.com/track/870775802', 'duration': 222, 'rank': 63883, 'explicit_lyrics': False, 'explicit_content_lyrics': 0, 'explicit_con
+19:10:47 Deezer track 870775802 bpm=0 error=None
+19:10:48 Deezer check 'Oiseaux-Tempête - Deserter': {'data': [{'id': 870775812, 'readable': True, 'title': 'Deserter', 'title_short': 'Deserter', 'title_version': '', 'isrc': 'FR10S2006225', 'link': 'https://www.deezer.com/track/870775812', 'duration': 52, 'rank': 16953, 'explicit_lyrics': False, 'explicit_content_lyrics': 0, 'explicit_content_cover'
+19:10:49 Deezer track 870775812 bpm=0 error=None
+19:10:50 Deezer track 870775822 bpm=0 error=None
+19:10:51 Deezer track 870775832 bpm=0 error=None
+19:11:00 Deezer checks this run: 12, found: 0
+19:11:09 Popularity checks this run: 12, found: 11
+19:11:10 Last.fm 'Oiseaux-Tempête - Canyons': None
+19:11:10 Last.fm 'Oiseaux-Tempête - Cité Nocturne': None
+19:11:11 Last.fm 'Oiseaux-Tempête - Deserter': None
+19:11:15 Last.fm checks this run: 12, found: 0
+19:11:33 ReccoBeats 200: {'content': []}
+19:11:33 ReccoBeats checks this run: 12, found: 0
+19:11:33 Lookups this run: 48. Tracks still to look up: 0 (popularity: 0).

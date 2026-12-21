@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:16+00:00",
+ "updated": "2026-12-21T19:11+00:00",
  "spotify_resume_at": 1793111104.9769309,
  "source": "Discogs + GetSongBPM.com",
  "releases": [
@@ -113316,6 +113316,541 @@
      "lfm_plays": 3814,
      "lfm_v": 2,
      "lfm_q": 1
+    }
+   ]
+  },
+  {
+   "id": 14689296,
+   "title": "TLAMESS (Sortilège) O.S.T.",
+   "artist": "Oiseaux-Tempête",
+   "year": 2020,
+   "genres": [
+    "Electronic",
+    "Jazz",
+    "Rock"
+   ],
+   "styles": [
+    "Experimental",
+    "Art Rock",
+    "Avantgarde",
+    "Noise",
+    "Free Improvisation",
+    "Space Rock",
+    "Shoegaze",
+    "Post Rock"
+   ],
+   "label": "Sub Rosa",
+   "format": "Vinyl",
+   "cover": "https://i.discogs.com/GCYO61NTcKJK5w9OjVft5pCoIPrtuKIRMZmUfoN7UUA/rs:fit/g:sm/q:90/h:413/w:413/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njg5/Mjk2LTE1Nzk2ODc3/MTYtNTc0Mi5qcGVn.jpeg",
+   "thumb": "https://i.discogs.com/KOaNk2YDZnLNpSUyVSwlqQkvweQOPvmi5TRHo8J4_z8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njg5/Mjk2LTE1Nzk2ODc3/MTYtNTc0Mi5qcGVn.jpeg",
+   "folder": "Uncategorized",
+   "added": "2026-12-21T09:51:07-08:00",
+   "url": "https://www.discogs.com/release/14689296",
+   "master_id": 1694156,
+   "orig_year": 2020,
+   "tracks": [
+    {
+     "pos": "A1",
+     "title": "Canyons",
+     "artist": "Oiseaux-Tempête",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-21",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Canyons artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Canyons artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Canyons",
+       "found": [
+        "Canyons - Wally Badarou",
+        "Canyons - Karli Fairbanks",
+        "Canyons - Devilinside"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 60346,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "21XeYf8WA2edK3hsUyS1GL",
+     "rb_v": 1
+    },
+    {
+     "pos": "A2",
+     "title": "Cité Nocturne",
+     "artist": "Oiseaux-Tempête",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-21",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Cité Nocturne artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Cite Nocturne artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Cite Nocturne",
+       "found": []
+      },
+      {
+       "search": "song:Cite Nocturne artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Cite Nocturne artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Cite Nocturne",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 63883,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "69dfOKamyWPqjWpMe6PIh6",
+     "rb_v": 1
+    },
+    {
+     "pos": "A3",
+     "title": "Deserter",
+     "artist": "Oiseaux-Tempête",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-21",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Deserter artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Deserter artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Deserter",
+       "found": [
+        "Deserter - Matthew Dear",
+        "Deserter - Sofa Surfers",
+        "Deserter - Daan"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 16953,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "0q7x3YfNwblHz1OYhHFpDb",
+     "rb_v": 1
+    },
+    {
+     "pos": "A4",
+     "title": "Drone Alpha",
+     "artist": "Oiseaux-Tempête",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-21",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Drone Alpha artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Drone Alpha artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Drone Alpha",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 34082,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "5lN6M1osSdYKS4ZIosACKa",
+     "rb_v": 1
+    },
+    {
+     "pos": "A5",
+     "title": "Cimetière",
+     "artist": "Oiseaux-Tempête",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-21",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Cimetière artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Cimetiere artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Cimetiere",
+       "found": [
+        "Cimetière - Jacquy Bitch",
+        "Cimetière Des CDs - Sans Pression",
+        "Cimetière - Grems"
+       ]
+      },
+      {
+       "search": "song:Cimetiere artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Cimetiere artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Cimetiere",
+       "found": [
+        "Cimetière - Jacquy Bitch",
+        "Cimetière Des CDs - Sans Pression",
+        "Cimetière - Grems"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 25862,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "3qbxIuuiIMaTOMNCaBCaqg",
+     "rb_v": 1
+    },
+    {
+     "pos": "A6",
+     "title": "Speaking Eyes",
+     "artist": "Oiseaux-Tempête",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-21",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Speaking Eyes artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Speaking Eyes artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Speaking Eyes",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 38079,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "48XR5EHHXkylRHr19yb8yp",
+     "rb_v": 1
+    },
+    {
+     "pos": "A7",
+     "title": "Une Étrange Forêt I",
+     "artist": "Oiseaux-Tempête",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-21",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Une Étrange Forêt I artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Une Etrange Foret I artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Une Etrange Foret I",
+       "found": []
+      },
+      {
+       "search": "song:Une Etrange Foret I artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Une Etrange Foret I artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Une Etrange Foret I",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 95305,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "0rv0EVa06RrfTDUWr6usUk",
+     "rb_v": 1
+    },
+    {
+     "pos": "B1",
+     "title": "Jettatura",
+     "artist": "Oiseaux-Tempête",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-21",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Jettatura artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Jettatura artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Jettatura",
+       "found": [
+        "Jettatura - Drama",
+        "Jettatura - John Psathas",
+        "Jettatura - Eshôl Pamtais"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 37403,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "6EXsn2lXDH0QAhICMSuLLX",
+     "rb_v": 1
+    },
+    {
+     "pos": "B2",
+     "title": "Snake Design",
+     "artist": "Oiseaux-Tempête",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-21",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Snake Design artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Snake Design artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Snake Design",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 25153,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "2UAQvHHBKquqIcpgnztB6G",
+     "rb_v": 1
+    },
+    {
+     "pos": "B3",
+     "title": "Overwinter",
+     "artist": "Oiseaux-Tempête",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-21",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Overwinter artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Overwinter artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Overwinter",
+       "found": [
+        "Overwinter - Banner Pilot",
+        "OverWinter - Kristoffer Gildenlöw",
+        "Overwintering - Northumbria"
+       ]
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": null,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "rb_v": 1
+    },
+    {
+     "pos": "B4",
+     "title": "Une Étrange Forêt II",
+     "artist": "Oiseaux-Tempête",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-21",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Une Étrange Forêt II artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Une Etrange Foret II artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Une Etrange Foret II",
+       "found": []
+      },
+      {
+       "search": "song:Une Etrange Foret I artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Une Etrange Foret I artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Une Etrange Foret I",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 95305,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "0rv0EVa06RrfTDUWr6usUk",
+     "rb_v": 1
+    },
+    {
+     "pos": "B5",
+     "title": "Tlamess (Closing Titles)",
+     "artist": "Oiseaux-Tempête",
+     "duration": "",
+     "cue_in": "0:00*",
+     "cue_out": "",
+     "looked_up": "2026-12-21",
+     "lookup_v": 4,
+     "bpm": "",
+     "camelot": "",
+     "tried": [
+      {
+       "search": "song:Tlamess (Closing Titles) artist:Oiseaux-Tempête",
+       "found": []
+      },
+      {
+       "search": "song:Tlamess artist:Oiseaux-Tempete",
+       "found": []
+      },
+      {
+       "search": "Tlamess",
+       "found": []
+      }
+     ],
+     "fb_v": 1,
+     "dz_v": 1,
+     "dz_rank": 22041,
+     "pop_v": 1,
+     "lfm_q": 1,
+     "lfm_listeners": null,
+     "lfm_plays": null,
+     "lfm_v": 2,
+     "spotify_id": "2ti08M9cAJwyWBnVY8qYKi",
+     "rb_v": 1
     }
    ]
   },
