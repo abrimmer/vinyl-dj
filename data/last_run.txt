@@ -1,9 +1,9 @@
 Finished
-19:53:55 Collection: 649 items
-19:53:55 Records: 649
-19:53:55 Fallback checks this run: 0
-19:53:55 Deezer checks this run: 0, found: 0
-19:53:55 Popularity checks this run: 0, found: 0
-19:53:55 Last.fm checks this run: 0, found: 0
-19:53:55 ReccoBeats checks this run: 0, found: 0
-19:53:55 Lookups this run: 0. Tracks still to look up: 0 (popularity: 0).
+00:07:22 Collection: 649 items
+00:07:22 Records: 649
+00:07:23 Fallback checks this run: 0
+00:07:23 Deezer checks this run: 0, found: 0
+00:07:23 Popularity checks this run: 0, found: 0
+00:07:23 Last.fm checks this run: 0, found: 0
+00:07:23 ReccoBeats checks this run: 0, found: 0
+00:07:23 Lookups this run: 0. Tracks still to look up: 0 (popularity: 0).
